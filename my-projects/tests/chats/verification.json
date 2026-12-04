@@ -15,7 +15,11 @@
   "nativeTests": "passed: complete source compile, shared JSON model validation, unsigned APK packaging",
   "androidPreparedVersion": "1.21",
   "androidPreparedVersionCode": 22,
-  "androidSigned": false,
-  "publicationBlocker": "original signing key missing in fresh workspace",
-  "publishedAPKUnchanged": "1.20"
+  "androidSigned": true,
+  "publicationBlocker": null,
+  "publishedAPKUnchanged": "1.20",
+  "androidPackage": "com.nicolenkoe.hub.recovery",
+  "installationMode": "parallel",
+  "originalPackageUpgradeBlocker": "old key not recovered; original package remains 1.20",
+  "newKeyBackup": "private Google Drive copy verified after explicit user permission"
 }

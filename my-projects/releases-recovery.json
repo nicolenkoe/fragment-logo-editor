@@ -1,0 +1,41 @@
+{
+  "schemaVersion": 1,
+  "packageName": "com.nicolenkoe.hub.recovery",
+  "installationMode": "parallel",
+  "legacyPackageName": "com.nicolenkoe.hub",
+  "signingCertificateSha256": "b8b2980f766d70e95921fb0177355af553a5ff4a9c8bc0b6fc893e3703156480",
+  "releases": [
+    {
+      "versionCode": 22,
+      "versionName": "1.21",
+      "channel": "testing",
+      "releasedAt": "2026-12-05",
+      "minSdk": 26,
+      "minAndroid": "8.0",
+      "apkUrl": "https://nicolenkoe.github.io/fragment-logo-editor/my-projects/my-projects-recovery-1.21.apk",
+      "sha256": "efeb461dadb6b12aa5559df7fd485438b84ec6b9cb10d1f7b7520cce4d3a26f9",
+      "sizeBytes": 1164366,
+      "notes": "Отдельная установка «Мои проекты — новая» рядом с прежней 1.20. Старое приложение и его данные сохраняются. Добавлен раздел личных чатов: Общие вопросы закреплён первым, до девяти других, ручной порядок или частые переходы, редактирование и перенос списка. Настройки и токен GitHub задаются в новой установке заново. Дальнейшие обновления этой установки используют отдельный канал и прежнюю подпись этой новой установки.",
+      "withdrawn": false
+    }
+  ],
+  "projectThreads": {
+    "my-projects": "https://chatgpt.com/local/6afbc15c-b5ac-8191-b689-765abe957078",
+    "CamaraD-downloads": "https://chatgpt.com/local/01a1a8f2-2e0b-7478-8848-32a86deaf053",
+    "CamaraD_App": "https://chatgpt.com/local/01a1a8f2-2e0b-7478-8848-32a86deaf053",
+    "hvost-pod-kontrolem": "https://chatgpt.com/local/6af50efb-cc3c-8191-a02e-302d0b3ea049",
+    "hvost-pod-kontrolem-downloads": "https://chatgpt.com/local/6af50efb-cc3c-8191-a02e-302d0b3ea049",
+    "enduro-club-downloads": "https://chatgpt.com/local/01a1b372-1c96-72c5-81d3-8ce34306c06e",
+    "enduro_moto": "https://chatgpt.com/local/01a1b372-1c96-72c5-81d3-8ce34306c06e",
+    "fragment-logo-editor": "https://chatgpt.com/local/6afb68f0-bfcc-8191-b002-84123846707f",
+    "screen-recorder-downloads": "https://chatgpt.com/local/6afb6be8-b9f0-8191-be20-accb13c6a04c"
+  },
+  "additionalProjects": [
+    {
+      "name": "hvost-pod-kontrolem",
+      "displayName": "Хвост под контролем",
+      "site": "https://nicolenkoe.github.io/hvost-pod-kontrolem-downloads/",
+      "html_url": "https://github.com/nicolenkoe/hvost-pod-kontrolem"
+    }
+  ]
+}

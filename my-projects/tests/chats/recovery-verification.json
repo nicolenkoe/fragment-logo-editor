@@ -1,0 +1,18 @@
+{
+  "version": "1.21",
+  "packageName": "com.nicolenkoe.hub.recovery",
+  "installation": "parallel; original com.nicolenkoe.hub remains unchanged",
+  "signed": true,
+  "checks": [
+    "APK signature, package and version",
+    "unique content provider and deep-link scheme",
+    "independent update manifest and trusted APK path",
+    "26 update-engine regression assertions",
+    "native personal-chats data model",
+    "browser chat import/export, ordering, persistence, invalid links",
+    "recovery and legacy web separation, public showcase unchanged"
+  ],
+  "physicalAndroidInstall": "not available; user check pending",
+  "newKeyBackup": "authorized private Google Drive copy; checksum matches and shared=false",
+  "generalChatURL": "not supplied; editable blank shortcut, no invented personal URLs"
+}

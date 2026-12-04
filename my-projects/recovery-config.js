@@ -1,0 +1,1 @@
+globalThis.HubRecovery=true;BuildCatalog.sources['my-projects']='https://nicolenkoe.github.io/fragment-logo-editor/my-projects/releases-recovery.json';BuildCatalog.initial['my-projects']={version:'1.21',code:22,apk:'https://nicolenkoe.github.io/fragment-logo-editor/my-projects/my-projects-recovery-1.21.apk',desktop:''};
