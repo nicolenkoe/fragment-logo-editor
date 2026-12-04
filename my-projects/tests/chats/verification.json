@@ -1,0 +1,21 @@
+{
+  "webRevision": "chats1",
+  "date": "2026-12-04",
+  "features": [
+    "General permanently first",
+    "up to nine extra shortcuts",
+    "manual or local click popularity order",
+    "edit and JSON import/export",
+    "device-local storage only",
+    "not loaded by public showcase"
+  ],
+  "generalQuestionsURL": "not supplied; editable blank shortcut",
+  "otherNineURLs": "not supplied; no invented links or popularity claims",
+  "webTests": "passed: CRUD/import/export, count limit, ordering, persistence, invalid links, responsive widths and public isolation",
+  "nativeTests": "passed: complete source compile, shared JSON model validation, unsigned APK packaging",
+  "androidPreparedVersion": "1.21",
+  "androidPreparedVersionCode": 22,
+  "androidSigned": false,
+  "publicationBlocker": "original signing key missing in fresh workspace",
+  "publishedAPKUnchanged": "1.20"
+}
